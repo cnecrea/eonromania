@@ -94,3 +94,5 @@ body:
       label: Sistem de operare
       description: Specificați sistemul de operare utilizat (ex. Home Assistant OS, Docker, etc.).
       placeholder: "Exemplu: Home Assistant OS"
+    validations:
+      required: true
