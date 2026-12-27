@@ -1,7 +1,7 @@
 {
   "repo": "",
   "prima_colectare": "",
-  "ultima_actualizare": "2026-12-26T12:11:26Z",
+  "ultima_actualizare": "2026-12-27T12:25:46Z",
   "zilnic": {
     "2026-03-01": {
       "clones_total": 2,
@@ -6986,6 +6986,38 @@
           "sursa": "Google",
           "vizite": 9,
           "vizitatori_unici": 8
+        },
+        {
+          "sursa": "hubinteligent.org",
+          "vizite": 2,
+          "vizitatori_unici": 2
+        },
+        {
+          "sursa": "chatgpt.com",
+          "vizite": 1,
+          "vizitatori_unici": 1
+        }
+      ],
+      "clones_total": 36,
+      "clones_unice": 23,
+      "views_total": 23,
+      "views_unice": 23
+    },
+    "2026-12-27": {
+      "stars": 56,
+      "forks": 6,
+      "watchers": 1,
+      "open_issues": 2,
+      "referrers": [
+        {
+          "sursa": "github.com",
+          "vizite": 19,
+          "vizitatori_unici": 17
+        },
+        {
+          "sursa": "Google",
+          "vizite": 10,
+          "vizitatori_unici": 9
         },
         {
           "sursa": "hubinteligent.org",
